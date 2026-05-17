@@ -17,7 +17,7 @@ library(tidyr)
 
 
 #### Load Freelancer Data ####
-X<-"M1g43$ee"
+X<-"Paste your Password here"
 Db <- dbConnect(RMariaDB::MariaDB(), user='root', password=X, dbname='Freelancer', host='localhost', port=3306)
 df <- dbGetQuery(Db, "SELECT * FROM Freelancer_Info")
 
